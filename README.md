@@ -1,4 +1,8 @@
 # Campus Event Registration System
+#Backend link
+https://fsd3-mt2-7u4j.onrender.com/
+#Frontend link
+https://fsd3-mt2-frontend-a2j9.onrender.com/
 
 A full-stack **Campus Event Registration System** built for the **Full Stack Development – MT2 Practical Examination**. It enables university administrators and students to manage campus events, register participants, enforce capacity and duplicate-registration rules, and monitor real-time statistics backed by MongoDB.
 
