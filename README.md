@@ -3,6 +3,40 @@
 https://fsd3-mt2-7u4j.onrender.com/
 #Frontend link
 https://fsd3-mt2-frontend-a2j9.onrender.com/
+## 🚀 Live Deployment
+
+The Campus Event Registration System is deployed on Render.
+
+### Frontend – Live Application
+https://fsd3-mt2-frontend-a2j9.onrender.com/
+
+### Backend – REST API
+https://fsd3-mt2-7u4j.onrender.com/
+
+### Backend API Endpoints
+
+| Method | Endpoint | Description |
+|---|---|---|
+| POST | `/api/events` | Create an event |
+| GET | `/api/events` | Retrieve all events |
+| DELETE | `/api/events/:id` | Delete an event |
+| POST | `/api/registrations` | Register a student |
+| GET | `/api/registrations` | Retrieve all registrations |
+
+### Technology Stack
+- React.js (Vite)
+- Node.js
+- Express.js
+- MongoDB Atlas
+- Mongoose
+- Render
+
+### Database
+Database Name: `CampusEventDB`
+
+Collections:
+- `events`
+- `registrations`
 
 A full-stack **Campus Event Registration System** built for the **Full Stack Development – MT2 Practical Examination**. It enables university administrators and students to manage campus events, register participants, enforce capacity and duplicate-registration rules, and monitor real-time statistics backed by MongoDB.
 
